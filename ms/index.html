@@ -1006,7 +1006,7 @@
     async function loadExternalUpdatesJson() {
       const badge = document.getElementById('jsonFeedStatusBadge');
       try {
-        const res = await fetch('./epf-updates.json', { cache: 'no-store' });
+        const res = await fetch('../epf-updates.json', { cache: 'no-store' });
         if (!res.ok) return;
         const data = await res.json();
         if (Array.isArray(data.tips) && data.tips.length > 0) {
@@ -1091,7 +1091,7 @@
 
     async function loadDividendHistoryJson() {
       try {
-        const res = await fetch('./dividend-history.json', { cache: 'no-store' });
+        const res = await fetch('../dividend-history.json', { cache: 'no-store' });
         if (!res.ok) return;
         const data = await res.json();
         if (Array.isArray(data.rates) && data.rates.length > 0) {
