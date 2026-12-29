@@ -111,7 +111,7 @@
           2. Simulator Dividen &amp; Dana Pencen (MADB)
         </button>
         <button type="button" role="tab" id="tabBtn3" aria-controls="tabPanel3" aria-selected="false" tabindex="-1" onclick="switchTab(3)" class="px-4 py-2 min-h-[44px] whitespace-nowrap shrink-0 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-slate-800 text-slate-300 hover:bg-slate-700">
-          3. Sejarah, Kos Peluang &amp; Tip
+          3. Sejarah Dividen &amp; Kos Peluang
         </button>
       </nav>
     </div>
@@ -628,27 +628,6 @@
       </div>
     
       <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
-        <div class="flex items-center justify-between mb-4">
-          <h2 class="text-lg font-extrabold text-slate-900">Tip Harian &ldquo;Tahukah Anda?&rdquo; &amp; Manfaat KWSP 2026</h2>
-          <span id="jsonFeedStatusBadge" class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold">Built-in 2026 Feed</span>
-        </div>
-        <div id="tipsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Kadar Caruman Majikan 13% vs 12%</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">Bagi gaji berkanun RM5,000 dan ke bawah (Bahagian A, bawah umur 60), kadar majikan adalah 13%. Melebihi RM5,000, kadar adalah 12%.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Agihan 3 Akaun KWSP</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">Setiap caruman baharu dibahagikan secara automatik kepada 75% Akaun Persaraan, 15% Akaun Sejahtera, dan 10% Akaun Fleksibel.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Kuasa Dividen Terkompaun (MADB)</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">Caruman lebih awal dalam tahun (seperti i-Simpan pada Januari) menerima lebih banyak hari akruan dividen.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
         <h2 class="text-lg font-extrabold text-slate-900 mb-1">Cara Semak &amp; Muat Turun Penyata KWSP</h2>
         <p class="text-xs text-slate-500 mb-4">Penyata Ahli (Member Statement) mengandungi caruman, dividen, baki dan sejarah pengeluaran anda. Boleh dimuat turun melalui i-Akaun.</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -679,6 +658,47 @@
     <!-- =================================================================== -->
 <!-- =================================================================== -->
 
+
+    <!-- Latest KWSP updates — static HTML rendered from ms/epf-updates.json by scripts/render-tips.py -->
+    <section id="kwspUpdates" aria-labelledby="kwspUpdatesTitle" class="mt-8">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 id="kwspUpdatesTitle" class="text-lg font-extrabold text-slate-900">Kemas Kini KWSP &amp; Tip EPF Terkini</h2>
+            <p class="text-xs text-slate-500 mt-0.5">Kemas kini yang disahkan daripada kwsp.gov.my — dikemas kini apabila KWSP mengumumkan perubahan.</p>
+          </div>
+          <span id="jsonFeedStatusBadge" class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold">Dikemas kini 2026-12-28</span>
+        </div>
+        <div id="tipsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- TIPS:START (generated from ms/epf-updates.json by scripts/render-tips.py — do not edit by hand) -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Had Pengeluaran Simpanan Lebihan Naik ke RM1.2 Juta pada 2027</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Mulai 1 Januari 2027, ahli bawah umur 55 tahun perlu mempunyai jumlah simpanan melebihi RM1.2 juta untuk mengeluarkan lebihan simpanan (had bagi 2026 ialah RM1.1 juta), dan had ini akan naik lagi kepada RM1.3 juta pada 2028. Hanya amaun simpanan yang melebihi had tersebut boleh dikeluarkan. (Sumber: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Akses i-Akaun dan Laman Web KWSP Dihadkan kepada Pengguna di Malaysia</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Berkuat kuasa serta-merta, akses kepada i-Akaun dan laman web KWSP dihadkan sementara kepada pengguna yang berada di Malaysia sahaja. Langkah ini adalah tindakan berjaga-jaga bagi tujuan keselamatan siber, dan KWSP memohon maaf atas sebarang kesulitan. (Sumber: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Kadar Caruman Majikan 13% vs 12%</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Bagi gaji berkanun RM5,000 dan ke bawah (Bahagian A, bawah umur 60), kadar majikan adalah 13%. Melebihi RM5,000, kadar adalah 12%. (Sumber: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Agihan 3 Akaun KWSP</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Setiap caruman baharu dibahagikan secara automatik kepada 75% Akaun Persaraan, 15% Akaun Sejahtera, dan 10% Akaun Fleksibel. (Sumber: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Kuasa Dividen Terkompaun (MADB)</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Caruman lebih awal dalam tahun (seperti i-Simpan pada Januari) menerima lebih banyak hari akruan dividen. (Sumber: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">i-Emas: Bayaran Bulanan Umur 55/60</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Pada umur 55, simpanan dalam Akaun Persaraan, Akaun Sejahtera dan Akaun Fleksibel digabungkan ke dalam Akaun 55, dan anda boleh memilih i-Emas (bayaran bulanan minimum RM100 sehingga umur 100 tahun) sambil baki simpanan terus menerima dividen tahunan. Bayaran dikreditkan pada 25hb setiap bulan. (Sumber: kwsp.gov.my)</p>
+          </div>
+<!-- TIPS:END -->
+        </div>
+      </div>
+    </section>
 
   </main>
 
@@ -1011,7 +1031,7 @@
         const data = await res.json();
         if (Array.isArray(data.tips) && data.tips.length > 0) {
           TIPS_DATA = data.tips;
-          if (badge) badge.textContent = 'External JSON Feed';
+          if (badge) badge.textContent = 'Dikemas kini ' + (data.updated || '');
           renderTipsGrid();
         }
       } catch (_) {}

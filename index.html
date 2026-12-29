@@ -112,7 +112,7 @@
           2. Dividend &amp; Retirement Fund Simulator (MADB)
         </button>
         <button type="button" role="tab" id="tabBtn3" aria-controls="tabPanel3" aria-selected="false" tabindex="-1" onclick="switchTab(3)" class="px-4 py-2 min-h-[44px] whitespace-nowrap shrink-0 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-slate-800 text-slate-300 hover:bg-slate-700">
-          3. History, Opportunity Cost &amp; Tips
+          3. Dividend History &amp; Opportunity Cost
         </button>
       </nav>
     </div>
@@ -629,27 +629,6 @@
       </div>
     
       <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
-        <div class="flex items-center justify-between mb-4">
-          <h2 class="text-lg font-extrabold text-slate-900">Daily Tips &ldquo;Did You Know?&rdquo; &amp; KWSP Benefits 2026</h2>
-          <span id="jsonFeedStatusBadge" class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold">Built-in 2026 Feed</span>
-        </div>
-        <div id="tipsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Employer Contribution Rate 13% vs 12%</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">For statutory wages of RM5,000 and below (Part A, under age 60), the employer rate is 13%. Above RM5,000, the rate is 12%.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">3-Account EPF Split</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">Every new contribution is automatically split into 75% Retirement Account, 15% Sejahtera Account, and 10% Flexible Account.</p>
-          </div>
-          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">The Power of Compounded Dividends (MADB)</h3>
-            <p class="text-xs text-slate-600 leading-relaxed">Contributions made earlier in the year (like i-Simpan in January) earn more dividend accrual days.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
         <h2 class="text-lg font-extrabold text-slate-900 mb-1">How to Check &amp; Download Your EPF Statement</h2>
         <p class="text-xs text-slate-500 mb-4">Your Member Statement includes contributions, dividends, balances and your withdrawal history. You can download it via i-Akaun.</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -680,6 +659,47 @@
     <!-- =================================================================== -->
 <!-- =================================================================== -->
 
+
+    <!-- Latest KWSP updates — static HTML rendered from epf-updates.json by scripts/render-tips.py -->
+    <section id="kwspUpdates" aria-labelledby="kwspUpdatesTitle" class="mt-8">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 id="kwspUpdatesTitle" class="text-lg font-extrabold text-slate-900">Latest KWSP Updates &amp; EPF Tips</h2>
+            <p class="text-xs text-slate-500 mt-0.5">Verified updates from kwsp.gov.my — refreshed whenever KWSP announces a change.</p>
+          </div>
+          <span id="jsonFeedStatusBadge" class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold">Updated 2026-12-28</span>
+        </div>
+        <div id="tipsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- TIPS:START (generated from epf-updates.json by scripts/render-tips.py — do not edit by hand) -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Excess Savings Withdrawal Threshold Rises to RM1.2 Million in 2027</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">From 1 January 2027, members below age 55 need total savings above RM1.2 million to withdraw their excess savings (the 2026 threshold is RM1.1 million), and the threshold rises again to RM1.3 million in 2028. Only the amount above that threshold can be withdrawn. (Source: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">i-Akaun and EPF Website Access Restricted to Users in Malaysia</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">With immediate effect, access to i-Akaun and the EPF website is temporarily restricted to users located in Malaysia only. The measure is a precautionary cybersecurity step, and EPF regrets any inconvenience caused. (Source: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">Employer Contribution Rate 13% vs 12%</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">For statutory wages of RM5,000 and below (Part A, under age 60), the employer rate is 13%. Above RM5,000, the rate is 12%. (Source: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">3-Account EPF Split</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Every new contribution is automatically split into 75% Retirement Account, 15% Sejahtera Account, and 10% Flexible Account. (Source: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">The Power of Compounded Dividends (MADB)</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Contributions made earlier in the year (like i-Simpan in January) earn more dividend accrual days. (Source: kwsp.gov.my)</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">i-Emas: Monthly Payments at Age 55/60</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">At age 55, savings in the Retirement, Sejahtera and Flexible Accounts are consolidated into Akaun 55, and you can opt for i-Emas (monthly payments from RM100 up to age 100) while the remaining balance keeps earning annual dividends. Payments are credited on the 25th of each month. (Source: kwsp.gov.my)</p>
+          </div>
+<!-- TIPS:END -->
+        </div>
+      </div>
+    </section>
 
   </main>
 
@@ -1012,7 +1032,7 @@
         const data = await res.json();
         if (Array.isArray(data.tips) && data.tips.length > 0) {
           TIPS_DATA = data.tips;
-          if (badge) badge.textContent = 'External JSON Feed';
+          if (badge) badge.textContent = 'Updated ' + (data.updated || '');
           renderTipsGrid();
         }
       } catch (_) {}
