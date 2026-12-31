@@ -23,8 +23,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 MAP = [
-    ("epf-updates.json", "index.html", "Updated"),
-    ("ms/epf-updates.json", "ms/index.html", "Dikemas kini"),
+    ("epf-updates.json", "index.html", "Updated", "https://kalkulatorkwsp.my/"),
+    ("ms/epf-updates.json", "ms/index.html", "Dikemas kini", "https://kalkulatorkwsp.my/ms/"),
 ]
 
 START = "<!-- TIPS:START"
@@ -45,7 +45,23 @@ def cards_html(tips: list[dict]) -> str:
     return "\n".join(out)
 
 
-def render(feed_rel: str, page_rel: str, badge_word: str) -> None:
+def sync_sitemap(loc: str, updated: str) -> None:
+    """Keep the <lastmod> of one sitemap entry in step with the feed's updated date."""
+    if not updated:
+        return
+    p = ROOT / "sitemap.xml"
+    if not p.exists():
+        return
+    s = p.read_text(encoding="utf-8")
+    pat = re.compile(
+        r"(<url>\s*<loc>" + re.escape(loc) + r"</loc>\s*<lastmod>)[^<]*(</lastmod>)"
+    )
+    s, n = pat.subn(lambda m: m.group(1) + updated + m.group(2), s)
+    if n:
+        p.write_text(s, encoding="utf-8", newline="")
+
+
+def render(feed_rel: str, page_rel: str, badge_word: str, loc: str) -> None:
     feed = ROOT / feed_rel
     page = ROOT / page_rel
     data = json.loads(feed.read_text(encoding="utf-8"))
@@ -75,9 +91,10 @@ def render(feed_rel: str, page_rel: str, badge_word: str) -> None:
         raise SystemExit(f"#jsonFeedStatusBadge not found in {page}")
 
     page.write_text(s, encoding="utf-8", newline="")
+    sync_sitemap(loc, updated)
     print(f"{page_rel}: {len(tips)} tips, updated {updated}")
 
 
 if __name__ == "__main__":
-    for feed_rel, page_rel, badge in MAP:
-        render(feed_rel, page_rel, badge)
+    for feed_rel, page_rel, badge, loc in MAP:
+        render(feed_rel, page_rel, badge, loc)
